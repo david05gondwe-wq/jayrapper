@@ -1,0 +1,376 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #021931;
+    color: #fff;
+}
+
+a { text-decoration: none; color: #5cc7ff; }
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;     /* Added for proper vertical alignment */
+    padding: 12px 25px;      /* Reduced from 20px 40px */
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+.logo { font-size: 26px; font-weight: bold; color: #6ac6ff; }
+
+nav a {
+    margin-left: 16px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+nav a:hover { color: #9ae3ff; }
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 80px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin: 0;
+    color: #82d7ff;
+}
+
+.hero-text p {
+    color: #bde9ff;
+    margin-bottom: 20px;
+}
+
+.artist-photo {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #5dcaff;
+    box-shadow: 0 0 25px rgba(94,174,255,0.7);
+}
+/* Hero Songs List */
+.hero-songs {
+    margin-top: 25px;
+    padding: 15px 20px;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    max-width: 400px;
+}
+
+.hero-songs h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ffd700;
+}
+
+.hero-songs ul {
+    list-style: disc;
+    padding-left: 20px;
+    color: #fff;
+}
+
+.hero-songs ul li {
+    margin-bottom: 6px;
+}
+
+/* Social links */
+.social-links {
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icon i {
+    font-size: 28px;
+    color: #77d2ff;
+    transition: 0.3s;
+}
+
+.social-icon:hover i {
+    color: #c3ecff;
+    transform: scale(1.2);
+}
+
+/* Button */
+.btn {
+    padding: 12px 28px;
+    background: #4ab9ff;
+    border-radius: 30px;
+    color: #000;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: #89d8ff;
+}
+
+/* Sections */
+.section {
+    padding: 70px 60px;
+}
+
+.section-title {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #8fd9ff;
+}
+
+/* Music Card */
+.music-card {
+    background: #043057;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* About */
+.about-text h3 {
+    color: #89dfff;
+    margin-top: 20px;
+}
+
+.about-text p, ul {
+    line-height: 1.8;
+}
+
+/* Contact */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+/* Contact Form Glow Effect */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border: 2px solid #5dcaff;
+    box-shadow: 0 0 15px #5dcaff;
+    transition: 0.25s ease-in-out;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: #012037;
+    color: #fff;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #010f20;
+    margin-top: 40px;
+    color: #79cfff;
+}
+
+/* Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.delay1 { transition-delay: 0.3s; }
+.delay2 { transition-delay: 0.6s; }
+
+/* Popup Background */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Popup box */
+.popup-box {
+    background: #022742;
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    animation: popupFade 0.3s ease;
+}
+
+@keyframes popupFade {
+    from { transform: translateY(-20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+}
+
+/* Spinner (center of button) */
+.spinner {
+    border: 3px solid rgba(255,255,255,0.3);
+    border-top: 3px solid #fff;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    animation: spin 0.8s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Disable button */
+.btn.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ============================
+    MOBILE RESPONSIVE SETTINGS
+   ============================ */
+@media (max-width: 991px) {
+    .hero {
+        padding: 50px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .artist-photo {
+        width: 250px;
+        height: 250px;
+        margin-top: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Header */
+    .header {
+        justify-content: center;
+        padding: 10px 18px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 15px;
+    }
+
+    /* Social Icons */
+    .social-links {
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .social-icon i {
+        font-size: 24px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .artist-photo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .section {
+        padding: 50px 25px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    nav a {
+        margin-left: 8px;
+        font-size: 14px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    /* Hero */
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .artist-photo {
+        width: 180px;
+        height: 180px;
+    }
+
+    .section {
+        padding: 40px 20px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .btn {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+
+    /* Social Icons Extra Small */
+    .social-links {
+        gap: 10px;
+    }
+
+    .social-icon i {
+        font-size: 20px;
+    }
+}
+
+/* Optional very small mobile stacking */
+@media (max-width: 360px) {
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .social-icon i {
+        font-size: 20px;
+    }
+}
